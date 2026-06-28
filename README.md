@@ -1,6 +1,6 @@
 # Chad Wallet
 
-![Chad Wallet Interface](screenshot.jpg "Chad Wallet")
+![Chad Wallet Interface](screenshot.png "Chad Wallet")
 
 Welcome to the **Chad Wallet** project! 
 
